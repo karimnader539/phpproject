@@ -1,0 +1,233 @@
+@charset "UTF-8";
+html, body, div, section, article, aside, header, hgroup, footer, nav, h1, h2, h3, h4, h5, h6, p, blockquote, address, time, span, em, strong, img, ol, ul, li, figure, canvas, video {
+    margin: 0;
+    padding: 0;
+}
+/*html5 display rule*/
+address, article, aside, canvas, details, figcaption, figure, footer, header, hgroup, nav, menu, nav, section, summary {
+    display: block;
+}
+html {
+    /*background: #ddd;*/
+}
+body {
+    font: 100% Georgia, "Times New Roman", Times, serif;
+    /*width: 1100px;*/
+    margin: 0 auto;
+    /*padding: 0 50px;*/
+    text-align:right;
+    position: relative;
+    background: white;
+}
+nav ul, ul.menu {
+    list-style: none;
+}
+/* layout styles */
+header#mainHeader {
+    height: 130px;
+}
+/*-------------presentation styles---------------*/
+/*header styles*/
+header#mainHeader {
+    background: url(../_images/tracks-logo.gif) no-repeat;
+    padding: 75px 0 0 0px;
+    position: relative;
+    border-bottom: 2px solid #7f7f7f;
+    margin-bottom: 5em;
+}
+header#mainHeader nav {
+    position: relative;
+    left: 0px;
+    top: 1;
+    padding-top: 55px;
+}
+header#mainHeader ul {
+    float: right;
+}
+header#mainHeader ul li {
+    float: right;
+}
+header#mainHeader ul li a{
+    font-family:  Arial, Helvetica, sans-serif;
+    font-size: 1.2em;
+    color: #000;
+    padding: 0 20px;
+    border-right: 1px solid #000;
+    text-decoration: none;
+}
+header#mainHeader ul li a:last-child{
+    border: none;
+}
+header#mainHeader ul li a.current {
+    color: #cb7d20;
+}
+header#mainHeader ul li a:hover {
+    color: #cb7d20;
+}
+header#mainHeader h1 {
+    font-size: 6em;
+    color: #e1d8b9;
+    font-weight: normal;
+}
+header#mainHeader p {
+    font-weight: normal;
+    color: #0;
+    font-size: 2em;
+}
+/*footer styles*/
+footer#pageFooter {
+    border-top: 2px solid #7f7f7f;
+    padding: 2em;
+}
+footer#pageFooter div.leftCol {
+    float: right;
+    width: 600px;
+}
+footer#pageFooter div.rightCol {
+    float: right;
+    width: 420px;
+    text-align: right;
+}
+footer#pageFooter div.rightCol a {
+    color: #666;
+}
+footer#pageFooter div.rightCol a:hover {
+    color: #952;
+}
+footer#pageFooter p {
+    margin-bottom: 1em;
+    color: #666;
+}
+footer#pageFooter p.topLink {
+    background: url(../_images/up.gif) no-repeat right center;
+    padding-right: 20px;
+}
+footer#pageFooter small {
+    font-style: italic;
+}
+/*=========================================================================*/
+body{
+    direction: rtl
+}
+.report{
+    text-align: center;
+    font-size: 32px;
+    font-weight: bold;
+    font-family: arial; 
+}
+legend{
+    font-family: "Arial",sans-serif;
+    border: 1px solid #ccc;
+    background: #FFF;
+    font-size: 18px;
+}
+HR{
+    position: relative;
+    top: -5ex ; 
+    background: #7f7f7f;
+    height: 1px;
+}
+.submit{
+    margin: 10px auto;
+    max-width: 200px;
+    text-align: center;
+}
+.submit input{
+    text-align: center;
+    margin-top: 10px;
+}
+input,textArea,select{
+    font-family:"Arial",sans-serif;
+    width: 100%;
+    border: 2px solid #ccc;
+    margin: 0 auto;
+    padding: 5px;
+    box-sizing:border-box;
+    font-size: 18px;
+    text-align: right;       
+}
+ul {
+    margin: 0;
+    padding: 0;
+}
+li {
+    float: right; 
+    list-style-type: none;
+}
+li a, .dropbtn {
+    display: inline-block;
+    color: white;
+    text-align: center;
+    text-decoration: none;
+}
+li a:hover, .dropdown:hover .dropbtn {
+    background-color: #c3cebc;
+}
+li.dropdown {
+    display: inline-block;
+}
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #f9f9f9;
+    min-width: 160px;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    z-index: 1;
+}
+.dropdown-content a {
+    color: black;
+    text-decoration: none;
+    display: block;
+    text-align: right;
+}
+.dropdown-content a:hover {
+    background-color: #f1f1f1
+}
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+tr{
+    border: 0px solid #000;
+}
+th{
+    background: #ddd;
+    text-align: center;
+}
+td{
+    font-family : "Arial",sans-serif;                 
+    margin: 0 0 5px;               
+    padding: 2px;
+    box-sizing: border-box;
+    font-size: 18px;
+    text-align: center;
+}
+a {
+    text-decoration: none;
+    color: #cb7d20;
+}
+a:hover {
+    color: #952;
+}
+.displayTable{
+    margin: 15px auto;
+}
+.displayTable table{
+    border: 3px solid #000;
+    border-collapse: collapse;
+    width: 100%;
+}
+.displayTable table tr{
+    border-bottom: 1px solid #000 ;
+}
+.displayTable table tr th{
+    border-bottom: 3px solid #000;
+}
+.displayTable table tr td,th{
+    border-right: 2px solid #000 ;
+    text-align: center;
+}
+.displayTable tr td input{
+    background-color: #bdc3c8; 
+    color: #070f2c;
+}

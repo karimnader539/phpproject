@@ -1,0 +1,324 @@
+:root {
+    --primary-color: #2c56ba;
+    --secondary-color: #1e3d8f;
+    --background-color: #f5f7fa;
+    --border-radius: 8px;
+    --box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+body {
+    background-color: var(--background-color);
+    font-family: 'Cairo', 'Arial', sans-serif;
+    margin: 0;
+    padding: 20px;
+    direction: rtl;
+}
+
+#mainHeader {
+    background: white;
+    padding: 20px;
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+    margin-bottom: 30px;
+    text-align: right;
+}
+.main-header-text {
+    display: flex;
+    flex-direction: column;
+
+    margin-top: -25px; /* ارفع النصوص لأعلى */
+}
+#mainHeader p {
+    margin: 8px 0;
+}
+
+.main-nav {
+    margin-top: 50px;
+}
+nav ul {
+    display: flex;
+    gap: 10px;
+    padding: 0;
+    list-style: none;
+    flex-wrap: wrap;
+    margin: 0;
+}
+
+nav a {
+    display: block;
+    padding: 10px 20px;
+    color: var(--primary-color);
+    text-decoration: none;
+    border-radius: var(--border-radius);
+    transition: all 0.3s ease;
+    font-size: 1rem;
+    position: relative;
+}
+
+nav a:hover, nav a.current {
+    background: var(--primary-color);
+    color: white;
+}
+
+form {
+    background: white;
+    padding: 30px;
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+    max-width: 1000px;
+    margin: 0 auto 30px auto;
+}
+
+fieldset {
+    border: 1px solid #ddd;
+    border-radius: var(--border-radius);
+    margin-bottom: 20px;
+    padding: 15px;
+    width: auto;
+    background: #fafdff;
+}
+
+legend {
+    color: var(--primary-color);
+    font-weight: bold;
+    font-size: 1.1rem;
+    padding: 0 10px;
+}
+
+table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0 10px;
+    background: transparent;
+}
+
+table th, table td {
+    text-align: center !important;
+    vertical-align: middle !important;
+    font-size: 1rem;
+    padding: 10px 8px;
+}
+
+table[border="3"], table[border="1"] {
+    border: none;
+    width: 100%;
+    margin: 20px 0;
+    background: white;
+    border-radius: var(--border-radius);
+    overflow: hidden;
+    box-shadow: var(--box-shadow);
+}
+
+table[border="3"] th, table[border="1"] th {
+    background: var(--primary-color);
+    color: white;
+    padding: 15px;
+    font-size: 1.1rem;
+}
+
+table[border="3"] td, table[border="1"] td {
+    border-bottom: 1px solid #eee;
+}
+
+input[type="text"], input[type="date"], select {
+    width: 90%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: var(--border-radius);
+    margin: 5px 0;
+    font-size: 1rem;
+    background: #fff;
+}
+
+.serial-number-input {
+    width: 18ch;
+    min-width: 18ch;
+    max-width: 100%;
+    box-sizing: border-box;
+    transition: width 0.08s ease;
+}
+
+input[type="submit"], input[type="reset"], button {
+    background: var(--primary-color);
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: var(--border-radius);
+    cursor: pointer;
+    transition: background 0.3s ease;
+    font-size: 1rem;
+    margin: 0 5px;
+}
+
+input[type="submit"]:hover, input[type="reset"]:hover, button:hover {
+    background: var(--secondary-color);
+}
+
+h1, h2 {
+    color: var(--primary-color);
+    text-align: center;
+    margin: 30px 0;
+}
+
+#pageFooter {
+    margin-top: 50px;
+    text-align: center;
+    color: #666;
+    background: none;
+    box-shadow: none;
+    padding: 10px 0;
+}
+
+.topLink a {
+    color: var(--primary-color);
+    text-decoration: underline;
+    font-size: 1rem;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #7f7f7f;
+    margin: 20px 0;
+}
+
+/* استايل خاص للـ select */
+select {
+    min-width: 180px;
+    max-width: 100%;
+    background: #fafdff;
+}
+
+.fieldset-row {
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+    align-items: flex-start;
+    justify-content: flex-start;
+}
+#display_consumed_condition {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.main-logo {
+    position: absolute;
+    top: -10px;
+    left: -15px;
+    width: 200px;
+    height: 200px;
+    padding: 4px;
+}
+/* أنماط اختيار الأعمدة */
+.column-selection-container {
+    background: white;
+    padding: 20px;
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+    margin: 20px 0;
+}
+
+.section-heading {
+    color: var(--primary-color);
+    font-size: 1.3rem;
+    margin-bottom: 15px;
+    text-align: right;
+}
+
+.subsection-heading {
+    color: var(--secondary-color);
+    font-size: 1.1rem;
+    margin: 15px 0;
+    text-align: right;
+}
+
+.checkbox-table-container {
+    overflow-x: auto;
+    margin: 15px 0;
+}
+
+.checkbox-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+}
+
+.checkbox-table td {
+    padding: 10px;
+    border: 1px solid #eee;
+    text-align: center;
+}
+
+.checkbox-label {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    cursor: pointer;
+    padding: 5px;
+    transition: all 0.3s ease;
+}
+
+.checkbox-label:hover {
+    color: var(--primary-color);
+}
+
+.checkbox-label input[type="checkbox"] {
+    width: auto;
+    margin: 0;
+}
+
+.output-container {
+    margin-top: 20px;
+    padding: 15px;
+    background: #f8f9fa;
+    border-radius: var(--border-radius);
+    border: 1px dashed #ccc;
+}
+
+/* تعديلات للشاشات الصغيرة */
+@media (max-width: 768px) {
+    .checkbox-table {
+        display: block;
+    }
+    
+    .checkbox-table tr {
+        display: flex;
+        flex-wrap: wrap;
+    }
+    
+    .checkbox-table td {
+        flex: 1 1 50%;
+        min-width: 120px;
+    }
+}
+
+
+.form_output2 {
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    
+}
+.form_output2 table {
+    width: 90%;
+    table-layout: auto;
+}.form_output2 td {
+    white-space: nowrap;
+    padding: 5px;
+}
+.main-nav {
+    margin-top: 30px;
+}
+input[name="Input_Date"] {
+    width: 90%;
+    padding: 6px;
+    font-size: 14px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+
+}

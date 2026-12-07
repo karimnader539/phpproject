@@ -1,0 +1,326 @@
+/* تحديث المتغيرات */
+:root {
+    --primary-color: #2c56ba;
+    --secondary-color: #1e3d8f;
+    --background-color: #f5f7fa;
+    --border-color: #ddd;
+    --border-radius: 12px;
+    --box-shadow: 0 4px 16px rgba(44,86,186,0.08);
+}
+
+/* تنسيقات عامة */
+body {
+    background-color: var(--background-color);
+    font-family: 'Cairo', sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.7;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 30px auto 0 auto;
+    padding: 0 16px;
+}
+
+/* تحسين الهيدر */
+#mainHeader {
+    background: white;
+    padding: 32px 24px 18px 24px;
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+    margin-bottom: 32px;
+    width: 100%;
+    text-align: right;
+}
+
+.main-title {
+    font-size: 25pt;
+    color: var(--primary-color);
+    font-weight: bold;
+    margin: 0 0 10px 0;
+    padding-right: 24px;
+    text-align: right;
+    letter-spacing: 1px;
+}
+
+.sub-title {
+    font-size: 15pt;
+    margin: 0 0 6px 0;
+    padding-right: 40px;
+    color: #444;
+    text-align: right;
+}
+
+/* تحسين القائمة */
+.nav-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 18px 0 0 0;
+    margin: 0;
+    list-style: none;
+    background: none;
+    justify-content: center;
+}
+
+.nav-list a {
+    display: block;
+    padding: 10px 22px;
+    color: var(--primary-color);
+    text-decoration: none;
+    border-radius: var(--border-radius);
+    background: #f5f7fa;
+    transition: all 0.2s;
+    font-weight: bold;
+    font-size: 1rem;
+    border: 1px solid transparent;
+}
+
+.nav-list a:hover,
+.nav-list a.current {
+    background: var(--primary-color);
+    color: #fff;
+    border-color: var(--primary-color);
+    box-shadow: 0 2px 8px rgba(44,86,186,0.08);
+    transform: translateY(-2px) scale(1.03);
+}
+
+.header-separator {
+    border: none;
+    height: 2px;
+    background: #e0e4ef;
+    margin: 0 auto 32px auto;
+    width: 60%;
+    opacity: 0.7;
+    border-radius: 2px;
+}
+
+/* تحسين النموذج */
+.search-form {
+    margin: 0 auto 32px auto;
+    background: white;
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+    padding: 32px 24px;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+}
+
+.form-section {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+
+fieldset {
+    background: #f8f9fa;
+    padding: 24px 18px;
+    border-radius: var(--border-radius);
+    border: 1px solid var(--border-color);
+    box-shadow: none;
+    margin: 0;
+}
+
+legend {
+    color: var(--primary-color);
+    font-weight: bold;
+    font-size: 1.1rem;
+    padding: 0 10px;
+}
+
+.input-table {
+    width: 100%;
+    border-spacing: 0 12px;
+}
+
+.input-table td {
+    padding: 8px 6px;
+    font-size: 1rem;
+}
+
+.input-table td:first-child {
+    font-weight: bold;
+    width: 38%;
+    color: #222;
+}
+
+/* تحسين حقول الإدخال */
+input[type="text"],
+input[type="date"],
+select {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius);
+    margin: 4px 0;
+    font-size: 1rem;
+    background: #fff;
+    transition: border-color 0.2s;
+}
+
+input[type="text"]:focus,
+input[type="date"]:focus,
+select:focus {
+    border-color: var(--primary-color);
+    outline: none;
+}
+
+select {
+    min-width: 160px;
+}
+
+.input-table input[type="text"],
+.input-table input[type="date"],
+.input-table select {
+    width: 235px;
+    max-width: 100%;
+    min-width: 120px;
+    box-sizing: border-box;
+}
+
+/* تحسين الأزرار */
+.button-group {
+    display: flex;
+    gap: 18px;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-top: 10px;
+}
+
+input[type="submit"],
+input[type="reset"] {
+    background: var(--primary-color);
+    color: white;
+    padding: 12px 32px;
+    border: none;
+    border-radius: var(--border-radius);
+    cursor: pointer;
+    transition: background 0.2s, transform 0.2s;
+    font-weight: bold;
+    font-size: 1rem;
+    box-shadow: 0 2px 8px rgba(44,86,186,0.08);
+}
+
+input[type="submit"]:hover,
+input[type="reset"]:hover {
+    background: var(--secondary-color);
+    transform: translateY(-2px) scale(1.04);
+}
+
+/* تنسيقات خاصة بصفحة تعديل الخصم فقط */
+body.submit-edit-discount .discount-form {
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(44,86,186,0.08);
+    padding: 32px 24px;
+    margin: 30px auto;
+    max-width: 500px;
+}
+
+body.submit-edit-discount fieldset {
+    border: 1px solid #e0e4ef;
+    border-radius: 10px;
+    background: #f8f9fa;
+    padding: 20px 16px;
+    margin-bottom: 20px;
+    width: 100% !important;
+}
+
+body.submit-edit-discount legend {
+    color: #2c56ba;
+    font-weight: bold;
+    font-size: 1.1rem;
+    padding: 0 10px;
+}
+
+body.submit-edit-discount table.discount-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0 10px;
+    margin-bottom: 10px;
+}
+
+body.submit-edit-discount table.discount-table td {
+    padding: 8px 4px;
+    font-size: 1rem;
+}
+
+body.submit-edit-discount table.discount-table td:first-child {
+    font-weight: bold;
+    color: #222;
+    width: 40%;
+}
+
+body.submit-edit-discount input[type="text"],
+body.submit-edit-discount input[type="date"],
+body.submit-edit-discount input[type="file"] {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #e0e4ef;
+    border-radius: 10px;
+    font-size: 1rem;
+    background: #fff;
+    transition: border-color 0.2s;
+}
+
+body.submit-edit-discount input[type="text"]:focus,
+body.submit-edit-discount input[type="date"]:focus {
+    border-color: #2c56ba;
+    outline: none;
+}
+
+body.submit-edit-discount input[type="file"] {
+    background: #f5f7fa;
+    border: none;
+    padding: 6px 0;
+}
+
+body.submit-edit-discount input[type="submit"] {
+    background: #2c56ba;
+    color: white;
+    padding: 12px 32px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.2s;
+    font-weight: bold;
+    font-size: 1rem;
+    margin-top: 10px;
+}
+
+body.submit-edit-discount input[type="submit"]:hover {
+    background: #1e3d8f;
+    transform: translateY(-2px) scale(1.04);
+}
+
+/* تحسينات للشاشات الصغيرة */
+@media (max-width: 992px) {
+    .form-grid {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+    .container, #mainHeader, .search-form {
+        padding: 12px;
+        width: 98%;
+    }
+}
+
+@media (max-width: 600px) {
+    .main-title {
+        font-size: 1.2rem;
+    }
+    .sub-title {
+        font-size: 1rem;
+    }
+    .search-form {
+        padding: 10px 2px;
+    }
+    .header-separator {
+        width: 90%;
+    }
+}

@@ -1,0 +1,57 @@
+/* Responsive Modern Grid Layout for Devices Advanced Query Console */
+.big_form {
+    position: relative;
+    max-width: 1320px;
+    height: auto;
+    padding: 26px 28px;
+}
+
+.big_form #condition {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    align-items: start;
+}
+
+.big_form fieldset {
+    position: static;
+    width: auto;
+    margin: 0;
+    padding: 18px 20px;
+}
+
+.tawrid_field {
+    grid-column: 1;
+    grid-row: 1 / span 2;
+}
+
+.est2lam_feild {
+    grid-column: 2;
+    grid-row: 1;
+}
+
+.sarf_field {
+    grid-column: 2;
+    grid-row: 2;
+}
+
+.show_column_table,
+.column-selection-container {
+    position: static;
+    grid-column: 1 / -1;
+    width: 100%;
+    margin-top: 8px;
+}
+
+@media (max-width: 960px) {
+    .big_form #condition {
+        grid-template-columns: 1fr;
+    }
+
+    .tawrid_field,
+    .est2lam_feild,
+    .sarf_field {
+        grid-column: auto;
+        grid-row: auto;
+    }
+}

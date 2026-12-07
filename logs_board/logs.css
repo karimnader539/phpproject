@@ -1,0 +1,248 @@
+.activity-logs {
+    padding: 18px;
+}
+
+.activity-logs .dashboard-intro {
+    max-width: 1000px;
+    margin-right: auto;
+    margin-left: auto;
+}
+
+.activity-log-filters {
+    box-sizing: border-box;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    gap: 14px;
+    max-width: none;
+    margin: 0 0 22px;
+    padding: 20px;
+    background: var(--surface-color, #fff);
+    border: 1px solid var(--border-soft, #e2e8f0);
+    border-radius: var(--border-radius, 10px);
+    box-shadow: var(--box-shadow, 0 4px 20px rgba(20, 42, 86, 0.06));
+}
+
+.activity-log-filters label {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    color: #39475a;
+    font-weight: 600;
+}
+
+.activity-log-filters input,
+.activity-log-filters select {
+    box-sizing: border-box;
+    width: 100%;
+    min-height: 42px;
+    margin: 0;
+    padding: 9px 11px;
+    border: 1px solid #d6deed;
+    border-radius: 6px;
+    background: #fff;
+    color: #263445;
+    font: inherit;
+}
+
+.activity-log-search {
+    grid-column: span 2;
+}
+
+.activity-log-filter-actions {
+    display: flex;
+    grid-column: 1 / -1;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.activity-log-filter-actions button,
+.activity-log-pagination button {
+    min-height: 40px;
+    padding: 8px 18px;
+    border: 1px solid #2c56ba;
+    border-radius: 6px;
+    background: #2c56ba;
+    color: #fff;
+    cursor: pointer;
+    font: inherit;
+}
+
+.activity-log-filter-actions .dashboard-reset-button,
+.activity-log-pagination .dashboard-reset-button {
+    background: #f5f7fa;
+    color: #1e3d8f;
+    border-color: #d6deed;
+}
+
+.activity-log-filters button:hover:not(:disabled),
+.activity-log-pagination button:hover:not(:disabled) {
+    filter: brightness(0.95);
+}
+
+.activity-logs .dashboard-error {
+    padding: 12px 16px;
+    border: 1px solid #e6aeb2;
+    border-radius: 6px;
+    background: #fff1f2;
+    color: #9c2731;
+}
+
+.activity-logs .dashboard-error[hidden] {
+    display: none;
+}
+
+.activity-log-filter-actions {
+    margin: 0;
+}
+
+.activity-log-results {
+    margin-top: 20px;
+}
+
+.activity-log-results-heading,
+.activity-log-pagination {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.activity-log-results-heading h2 {
+    margin: 4px 0 16px;
+}
+
+.activity-log-results-heading span,
+.activity-log-pagination span {
+    color: #5e6875;
+}
+
+.activity-log-table-wrap {
+    overflow-x: auto;
+}
+
+.activity-log-table {
+    width: 100%;
+    min-width: 1050px;
+    border-collapse: collapse;
+    text-align: right;
+}
+
+.activity-log-table th,
+.activity-log-table td {
+    padding: 11px 9px;
+    border-bottom: 1px solid #e3e8ef;
+    vertical-align: top;
+}
+
+.activity-log-table th {
+    background: linear-gradient(180deg, var(--navy-850, #0f1e3a) 0%, var(--navy-800, #13274c) 100%);
+    color: #ffffff;
+    white-space: nowrap;
+    border-bottom: 2px solid var(--royal-500, #2563eb);
+}
+
+.activity-log-table tbody tr:hover {
+    background: var(--royal-50, #f2f6ff);
+}
+
+.activity-log-description {
+    min-width: 220px;
+    max-width: 380px;
+    margin: 0 0 8px;
+    overflow-wrap: anywhere;
+}
+
+.activity-log-table details {
+    color: #465365;
+}
+
+.activity-log-table summary {
+    cursor: pointer;
+    color: #2c56ba;
+}
+
+.activity-log-table details > strong {
+    display: block;
+    margin: 12px 0 6px;
+    color: #39475a;
+}
+
+.activity-log-values,
+.activity-log-changes {
+    width: 100%;
+    margin-top: 10px;
+    border-collapse: collapse;
+    text-align: right;
+}
+
+.activity-log-values {
+    display: grid;
+    grid-template-columns: minmax(130px, 0.6fr) minmax(180px, 1.4fr);
+}
+
+.activity-log-values dt,
+.activity-log-values dd,
+.activity-log-changes th,
+.activity-log-changes td {
+    margin: 0;
+    padding: 8px;
+    border-bottom: 1px solid #e3e8ef;
+    overflow-wrap: anywhere;
+}
+
+.activity-log-values dt,
+.activity-log-changes th {
+    color: #1e3d8f;
+    font-weight: 600;
+}
+
+.activity-log-values dd {
+    color: #263445;
+}
+
+.activity-log-changes {
+    min-width: 520px;
+}
+
+.activity-log-changes th {
+    background: #f3f6fb;
+}
+
+.activity-log-empty {
+    padding: 32px !important;
+    color: #5e6875;
+    text-align: center;
+}
+
+.activity-log-pagination {
+    justify-content: center;
+    margin-top: 18px;
+}
+
+.activity-log-pagination button:disabled {
+    cursor: not-allowed;
+    opacity: 0.5;
+}
+
+@media (max-width: 760px) {
+    .activity-logs {
+        padding: 10px;
+    }
+
+    .activity-log-search {
+        grid-column: auto;
+    }
+
+    .activity-log-filter-actions {
+        flex-direction: column;
+    }
+
+    .activity-log-filter-actions button {
+        width: 100%;
+    }
+
+    .activity-log-results-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}

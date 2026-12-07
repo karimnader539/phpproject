@@ -1,0 +1,45 @@
+.big_form
+{
+    position: relative;
+    padding: 8px;
+    height: 1520px;
+
+}
+fieldset
+{
+    padding:15px 25px;
+}
+.column-selection-container
+{
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+}
+.tawrid_field
+{
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    width: 35%;
+    
+}
+.sarf_field
+{
+    position: absolute;
+   top: 260px;
+    left: 10px;
+    width: 48%;
+}
+.est2lam_feild
+{
+    position : absolute ;
+     top : 10px ; 
+    left : 10px; 
+    width: 35%;
+}
+.show_column_table
+{
+   position: absolute;
+   top: 77%;
+    right: 10px;
+}

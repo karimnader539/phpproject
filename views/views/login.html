@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>Login</title>
+        <link href="../config/_css/select_consumed.css" rel="stylesheet" media="screen">  
+    </head>
+
+    <body dir="rtl">
+
+        <header id="mainHeader">
+            <img src="config/_images/لوجو ألوان جديد.png" alt="شعار الأمن المركزي" class="main-logo">
+            <p style=" font-size : 25pt; color : #2c56ba "><b>قطاع الأمن المركزى</b></p>
+            <p style=" font-size : 15pt; padding-right: 20px">الادارة العامة للأمانة القطاع</p>
+            <p style=" font-size : 15pt; padding-right: 20px"> ادارة تكنولوجيا المعلومات</p>
+        </header>
+
+        <h1  align="center"> قاعدة بيانات مخازن الحاسب الآلي بقطاع الامن المركزي</h1>
+        
+        <h2  align="center" style="position: relative;top: -4em"> صفحة تسجيل الدخول</h2>
+
+        <form action="config/login_submit.php" method="POST">
+            <table border="0" width="50%" cellspacing="15" cellpadding="15">
+
+                <tbody>
+                    <tr>
+                        <td><b>اسم المستخدم</b></td>
+                        <td><input type="text" name="username"></td>
+                    </tr>
+                    <tr>
+                        <td ><b>كلمة المرور</b></td>
+                        <td><input type="password" name="password"></td>
+                    </tr>
+                    <tr>
+                        <td> <input type="submit" value="تسجيل الدخول" name="login"></td>
+                        
+                    </tr>
+                </tbody>
+            </table>
+ 
+        </form> 
+
+
+
+        <footer id="pageFooter">
+
+            <p class="topLink"><a href="#mainHeader">أعلى الصفحة</a></p>         
+            <p>جميع الحقوق محفوظة لادارة تكنولوجيا المعلومات بقطاع الامن المركزى  2025 &copy;</p>
+
+        </footer>
+
+    </body>
+</html>

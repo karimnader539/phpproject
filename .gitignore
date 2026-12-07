@@ -1,0 +1,13 @@
+*.sql
+*.env
+.env
+/vendor/
+/node_modules/
+*.log
+*.tmp
+
+config/connect.php
+config/database_config.php
+views/config/connect.php
+nbproject/private/
+views/nbproject/private/
